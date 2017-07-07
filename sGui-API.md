@@ -3,7 +3,7 @@ The sGui API is a sPhone recommended GUI API.
 To use it, you first have to initialise your current viewport.
 To do that write
 ```lua
-local app = sgui.create( <Window, term.current() or term.native()> , <optional background colour> , <optional. Write anything here to disallow termination>
+local app = sgui.create(targetTerm , _backgroundColour , _writingAnythingHereWillDisallowTermination)
 ```
 
 Once you have the sgui object, it opens up the following methods:
