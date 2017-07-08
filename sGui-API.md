@@ -8,10 +8,17 @@ local app = sgui.create(targetTerm , _backgroundColour , _writingAnythingHereWil
 
 Once you have the sgui object, it opens up the following methods:
 
+## Timers
+
+```lua
+app.addTimer(runCallbackEveryThisAmountOfSeconds,callback) --Returns ID of timer.
+app.deleteTimer(id) --Deletes timer
+```
+
 ## Item management
 
 ```lua
-app.deleteItem(itemId) --Add button, add input or add label return the item ID
+app.deleteItem(itemId) --Add button, add input or add label return the item ID. WONT WORK WITH TIMERS!!!
 ```
 
 ## Buttons
@@ -66,6 +73,41 @@ app.exit() --Can be used to exit if you disabled termination. Recommended
 
 ```lua
 app.alert(text, _titleText, _titleTextColour, _borderColour, _middleColour, _middleTextColour, _okButtonBackgroundColour, _okButtonTextColour)
+```
+
+## Shapes & images
+
+### Lines
+
+```lua
+app.addLine(startX,startY,endX,endY,colour) --Returns Item ID
+
+app.alterLine(id,_newStartX,_newStartY,_newEndX,_newEndY,_newColour)
+```
+
+### Boxes (empty)
+
+```lua
+app.addBox(startX,startY,endX,endY,colour) --Returns Item ID
+
+app.alterBox(id,_newStartX,_newStartY,_newEndX,_newEndY,_newColour)
+```
+
+
+### Boxes (filled)
+
+```lua
+app.addFilledBox(startX,startY,endX,endY,colour) --Returns Item ID
+
+app.alterFilledBox(id,_newStartX,_newStartY,_newEndX,_newEndY,_newColour)
+```
+
+### Images
+
+```lua
+app.addImage(imageTable,x,y) --Returns Item ID / You can get imageTable by running panintutils.loadImage(file)
+
+app.alterImage(itemId,_newImageTable, _newX, _newY
 ```
 
 ## A function to make it all start running
