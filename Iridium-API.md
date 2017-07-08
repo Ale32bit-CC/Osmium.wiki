@@ -3,7 +3,7 @@ The Iridium API is an Osmium recommended GUI API.
 To use it, you first have to initialise your current viewport.
 To do that write
 ```lua
-local app = ir.create(targetTerm , _backgroundColour , _allowTerminate)
+local app = ir.create(_table_ targetTerm , _int_ _backgroundColour , _boolean_ _allowTerminate)
 ```
 _allowTerminate default value is `true`
 
