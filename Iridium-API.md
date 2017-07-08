@@ -5,6 +5,7 @@ To do that write
 ```lua
 local app = ir.create(targetTerm , _backgroundColour , _allowTerminate)
 ```
+_allowTerminate default value is `true`
 
 Once you have the iridium object, it opens up the following methods:
 
