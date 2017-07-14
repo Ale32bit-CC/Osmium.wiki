@@ -1,2 +1,1 @@
-Welcome to the sPhone-2.0 wiki!
-
+# Welcome to the Osmium wiki!
